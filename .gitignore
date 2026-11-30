@@ -1,0 +1,11 @@
+.godot/
+.export/
+android/build/
+build/*.apk
+build/*.aab
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
